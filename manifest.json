@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Biomaze Seek 5s",
+  "version": "1.0.0",
+  "description": "Use mouse Back and Forward to seek five seconds in Biomaze videos.",
+  "content_scripts": [{
+    "matches": ["https://biomaze.ir/*", "https://www.biomaze.ir/*"],
+    "js": ["seek.js"],
+    "run_at": "document_start",
+    "all_frames": true,
+    "match_about_blank": true
+  }]
+}
